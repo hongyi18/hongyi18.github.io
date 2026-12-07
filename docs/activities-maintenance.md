@@ -47,7 +47,7 @@ Shared canonical keys are independent of the displayed translations:
 | `media` | `media_coverage` |
 | `outreach` | `video`, `public_talk` |
 | `recognition` | `honor`, `grant`, `fellowship`, `award`, `scholarship` |
-| `music` | `concert`, `music_salon` |
+| `music` | `concert`, `music_salon`, `art_exhibition` |
 
 Subtype names, common link labels, filter names/order, section titles, status messages, and the shared Remote label are translated in `_data/activities_ui.yml`. Invited status and awards attached to other activities remain localized `distinction` text rather than new subtypes.
 

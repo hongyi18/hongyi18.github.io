@@ -1,7 +1,51 @@
 # Shared facts once; adjacent English and Chinese display text.
 # See docs/activities-maintenance.md for editing rules.
 
+# 2027
+
+- id: "talk-2027-06-symmetry"
+  date: "2027-06-25"
+  type: "talk"
+  subtype: "conference_talk"
+  en:
+    display_date: "25 Jun 2027"
+    distinction: "Invited talk"
+    title: "Talk title to be announced"
+    organization: "6th International Conference on Symmetry (Symmetry 2027)"
+    location: "Shanghai, China"
+  zh:
+    display_date: "2027年6月25日"
+    distinction: "邀请报告"
+    title: "报告标题待定"
+    organization: "第六届国际对称性会议（Symmetry 2027）"
+    location: "中国，上海"
+  links:
+    - label: "event"
+      url: "https://sciforum.net/event/symmetry2027/home"
+
 # 2026
+
+- id: "music-2026-11-painting-in-dialogue-with-music"
+  date: "2026-11-29"
+  type: "music"
+  subtype: "art_exhibition"
+  en:
+    display_date: "29 Nov 2026"
+    title: "Painting in dialogue with music: A cross-disciplinary art exhibition"
+    organization: "Piano performance"
+    host: "Zhongyi Art Center"
+    location: "Luzhou, China"
+    note: "With soprano Dr. Xia Liu, bass Dr. Xiaozhen Qiu, artist Qiang Tu, and others"
+  zh:
+    display_date: "2026年11月29日"
+    title: "绘画对话音乐跨界艺术展"
+    organization: "钢琴演出"
+    host: "中颐艺术中心"
+    location: "中国，泸州"
+    note: "与女高音刘霞博士、男低音邱孝真博士、艺术家涂强等人合作"
+  links:
+    - label: "event"
+      url: "https://mp.weixin.qq.com/s/SvU_vliYIuwBU2OntYgOTQ"
 
 - id: "paper-2026-09-metastable-neutron-stars"
   date: "2026-09-24"

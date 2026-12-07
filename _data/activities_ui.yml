@@ -31,6 +31,7 @@ en:
     scholarship: "Scholarship"
     concert: "Concert"
     music_salon: "Music salon"
+    art_exhibition: "Art exhibition"
   link_labels:
     arxiv: "arXiv"
     journal: "Journal"
@@ -81,6 +82,7 @@ zh:
     scholarship: "奖学金"
     concert: "音乐会"
     music_salon: "音乐沙龙"
+    art_exhibition: "艺术展"
   link_labels:
     arxiv: "arXiv"
     journal: "期刊"
